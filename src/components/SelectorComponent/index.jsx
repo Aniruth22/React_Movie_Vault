@@ -4,12 +4,8 @@ import { Link } from 'react-router-dom';
 
 export default function FavouriteButton() {
 
-  const OnFavButtonClick=()=>{
-    
-  }
-
   return (
-      <Button onClick={OnFavButtonClick} component={Link} to="/favourites" variant="contained" endIcon={<FavoriteIcon />}>
+      <Button component={Link} to="/favourites" variant="contained" endIcon={<FavoriteIcon />}>
         Favourites
       </Button>
   );

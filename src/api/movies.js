@@ -21,7 +21,7 @@ export const getMoviesOnSearch=(value)=>async dispatch=>{
     try{
         const{data}=await axios.get(URL);
         dispatch(setMovies(data.results));
-        console.log(data.results);
+        // console.log(data.results);
     }
     catch(error){
         return error;
